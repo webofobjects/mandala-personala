@@ -81,7 +81,7 @@ Pagina e deja pregătită pentru căutări: titlul, descrierea și titlurile sec
 Ce mai poți face tu:
 
 - [ ] Adaugă site-ul în **Google Search Console** (gratuit) și trimite harta site-ului: `https://mandalapersonala.ro/sitemap-index.xml`.
-- [ ] Pune linkul spre site pe paginile tale de Facebook sau Instagram. Dacă îmi dai adresele lor, le adaug și în datele pentru Google.
+- [x] Instagram (@mandalapersonala) e pe site: la contact, sub galerie, în subsol și în datele pentru Google. Pune și tu linkul spre site în descrierea profilului de Instagram. Dacă ai și pagină de Facebook, dă-mi adresa și o adaug la fel.
 - [ ] Când ai recenzii reale (de exemplu pe Google), cu acordul clienților, se pot arăta pe pagină.
 - [ ] Online, „mandala personală” înseamnă uneori o mandala „calculată” după data nașterii. Dacă folosești și tu data nașterii, spune-mi și adaug o întrebare despre asta; dacă nu, pagina rămâne așa.
 

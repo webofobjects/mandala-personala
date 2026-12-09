@@ -1,5 +1,7 @@
 ---
 import { Picture, getImage } from 'astro:assets';
+import InstagramIcon from './InstagramIcon.astro';
+import { site } from '../data/site';
 import { galerie } from '../data/continut';
 import { lucrari, lucrare, vizibileInitial } from '../data/lucrari';
 import { accent } from '../lib/text';
@@ -86,6 +88,14 @@ const ascunse = items.length - vizibileInitial;
         </div>
       )
     }
+
+    <p class="mt-8 flex justify-center">
+      <a href={site.instagram} rel="noopener" target="_blank" class="link inline-flex items-center gap-2 text-ink">
+        <InstagramIcon size={18} class="shrink-0" />
+        <span>{galerie.instagram}</span>
+        <span class="sr-only"> (se deschide într-o filă nouă)</span>
+      </a>
+    </p>
   </div>
 
   <dialog

@@ -1,5 +1,6 @@
 ---
 import DotMark from './DotMark.astro';
+import InstagramIcon from './InstagramIcon.astro';
 import { nav, subsol } from '../data/continut';
 import { site, telHref, mailtoHref } from '../data/site';
 
@@ -36,6 +37,13 @@ const actualizat = new Intl.DateTimeFormat('ro-RO', { day: 'numeric', month: 'lo
       <p class="font-display text-lg text-gold-light italic">{subsol.comenziTitlu}</p>
       <p class="mt-3"><a href={telHref} class="text-xl text-paper tabular-nums hover:text-gold-light">{site.telefon}</a></p>
       <p class="mt-1"><a href={mailtoHref} class="[overflow-wrap:anywhere] text-paper hover:text-gold-light">{site.email.split('@')[0]}<wbr />@{site.email.split('@')[1]}</a></p>
+      <p class="mt-3">
+        <a href={site.instagram} rel="noopener" target="_blank" class="inline-flex items-center gap-2 text-paper hover:text-gold-light">
+          <InstagramIcon size={18} class="shrink-0" />
+          <span>{site.instagramCont}</span>
+          <span class="sr-only"> pe Instagram (se deschide într-o filă nouă)</span>
+        </a>
+      </p>
     </div>
   </div>
   <div class="border-t border-white/10">

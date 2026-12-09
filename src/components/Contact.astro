@@ -1,5 +1,6 @@
 ---
 import DotTrail from './DotTrail.astro';
+import InstagramIcon from './InstagramIcon.astro';
 import { contact } from '../data/continut';
 import { site, telHref, smsHref, mailtoHref } from '../data/site';
 import { accent } from '../lib/text';
@@ -53,6 +54,21 @@ const [emailUser, emailDomeniu] = site.email.split('@');
           </button>
         </div>
         <p class="sr-only" aria-live="polite" data-mesaj-copiere></p>
+      </div>
+
+      <div class="border border-line bg-paper p-7 sm:p-9">
+        <p class="text-sm font-semibold tracking-wide text-gold-deep">{contact.instagramEticheta}</p>
+        <a
+          href={site.instagram}
+          rel="noopener"
+          target="_blank"
+          class="mt-3 inline-flex items-center gap-3 font-display text-[clamp(1.2rem,0.9rem+1vw,1.65rem)] leading-snug text-ink hover:text-indigo"
+        >
+          <InstagramIcon size={26} class="shrink-0" />
+          <span>{site.instagramCont}</span>
+          <span class="sr-only"> (se deschide într-o filă nouă)</span>
+        </a>
+        <p class="mt-3 text-[0.95rem] text-ink-2" set:html={accent(contact.instagramText)} />
       </div>
     </div>
   </div>

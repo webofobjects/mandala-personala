@@ -9,6 +9,9 @@ export const site = {
   telefon: '0742 036 249',
   telefonLink: '+40742036249',
   email: 'mandalapersonala@gmail.com',
+
+  instagram: 'https://www.instagram.com/mandalapersonala/',
+  instagramCont: '@mandalapersonala',
 } as const;
 
 // Mărimile pânzei și prețurile (latura în cm). De aici le iau toate secțiunile site-ului.

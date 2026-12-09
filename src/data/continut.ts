@@ -52,6 +52,7 @@ export const galerie = {
   text: 'Toate sunt pictate de mână, cele mai multe punct cu punct. Fotografiile sunt ale lucrărilor mele; pe ecran, culorile și auriul pot arăta puțin diferit.',
   maiMult: 'Vezi toate lucrările',
   maiPutin: 'Arată mai puține',
+  instagram: 'Vezi mai multe pe Instagram',
 };
 
 export const beneficii = {
@@ -255,6 +256,8 @@ export const contact = {
   emailButon: 'Scrie-mi un e-mail',
   copiaza: 'Copiază adresa',
   copiat: 'Adresa a fost copiată.',
+  instagramEticheta: 'Instagram',
+  instagramText: 'Mai multe lucrări de-ale mele găsești pe Instagram.',
 };
 
 export const subsol = {
